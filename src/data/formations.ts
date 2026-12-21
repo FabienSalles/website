@@ -15,6 +15,79 @@ export interface FormationSession {
 // Données des formations
 export const formationSessions: FormationSession[] = [
   {
+    date: '2026-12',
+    name: 'git',
+    number: 8,
+    recommendations: [
+      {
+        name: 'Participant',
+        note: 5,
+        recommendation: "Les exercices sont parfaitement construits, préparés et adaptés"
+      },
+      {
+        name: 'Yves Dubois-Pèlerin',
+        note: 5,
+        recommendation: "J'ai apprécié le fait que Fabien creuse vraiment les sujets, en l'occurrence la richesse et les pièges des commandes Git. Les exercices sont très bien conçus, réalisés et présentés. Fabien est nuancé dans ses opinions qui sont nourries par une solide expérience."
+      },
+      {
+        name: 'Nicolas Wallart',
+        note: 5,
+        recommendation: "Formation super intéressante et avec un côté pratique encourageant pour lâcher les interfaces graphiques.\nJ'ai bien apprécié ces 2 jours. Les exercices expliquent bien le fonctionnement dans des scénarios facilement transposable dans le travail quotidien."
+      }
+    ]
+  },
+  {
+    date: '2026-12',
+    name: 'git',
+    number: 8,
+    recommendations: [
+      {
+        name: 'Participant',
+        note: 5,
+        recommendation: "Très bon équilibre entre la théorie et la pratique. Merci pour la formation"
+      },
+      {
+        name: 'Miguel I.',
+        note: 5,
+        recommendation: "Fabien maîtrise parfaitement son sujet et jouit d'une grande expérience. Il est pédagogue et disponible. Les exercices sont très bien structurés. Le contenu du cours est destiné à un public averti"
+      },
+      {
+        name: 'Kevin Notari',
+        note: 5,
+        recommendation: "Un intervenant vraiment au top : à l'écoute, disponible et compétent. Merci !\nUne formation bien structurée et simple à suivre : les commandes prêtes à l'emploi pour mettre en place chaque exercice font gagner un temps précieux"
+      }
+    ]
+  },
+  {
+    date: '2026-12',
+    name: 'phpunit',
+    number: 3,
+    recommendations: [
+      {
+        name: 'Participant',
+        note: 5,
+        recommendation: "Notre formateur Fabien est très compétent et passionné par les sujets présentés."
+      }
+    ]
+  },
+  {
+    date: '2026-10',
+    name: 'git',
+    number: 10,
+    recommendations: [
+      {
+        name: 'Xavier Ferrer',
+        note: 5,
+        recommendation: "J'avais un peu peur de traîner trop sur les bases de git\nMais la deuxième journée répond pile a mon attente (reviewer, corriger les bêtises, y compris les miennes)"
+      },
+      {
+        name: 'Vincent A.',
+        note: 5,
+        recommendation: "Pédagogue, motivé, et très disponible"
+      }
+    ]
+  },
+  {
     date: '2026-08',
     name: 'git',
     number: 5,
