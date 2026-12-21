@@ -154,39 +154,6 @@ const courseJsonLd = {
     </div>
   </section>
 
-  <!-- SECTION DIFFÉRENCIATION (cream) -->
-  <section class="py-16">
-    <div class="container mx-auto px-4">
-      <h2 class="text-2xl font-bold mb-6 text-center">Comment se passe un exercice</h2>
-      <div class="prose prose-lg max-w-3xl mx-auto">
-        <p class="text-foreground">
-          La formation repose sur des exercices qui exposent des cas réels.
-          Chacun part d'une situation qu'une équipe rencontre tôt ou tard,
-          pour comprendre comment se comporter avec Git, et dans quel cas.
-        </p>
-        <ul class="space-y-2 text-foreground-heading mb-4">
-          <li><strong>Interactifs.</strong> Tu tapes les commandes dans ton terminal, sur un dépôt préparé pour le cas.</li>
-          <li><strong>Reproductibles.</strong> Un script remet l'exercice à zéro. Tu peux te tromper et recommencer autant de fois que tu veux, et tout le groupe part du même état.</li>
-          <li><strong>Corrigés.</strong> Chaque exercice a un corrigé exécutable. Il se rejoue à côté de ton travail sans y toucher : tu compares ton résultat au sien au lieu de recopier une solution.</li>
-          <li><strong>Pas à pas, si tu veux.</strong> Le corrigé peut aussi se dérouler commande par commande. Tu lis ce qui va se passer, tu valides, tu regardes le résultat. C'est utile quand une étape t'a échappé, ou pour refaire l'exercice seul plus tard.</li>
-          <li>Les corrigés sont rejoués en intégration continue sous Ubuntu et sous Windows.</li>
-        </ul>
-        <p class="text-foreground">
-          À la fin des deux jours, chacun devrait avoir assez de recul pour décider
-          comment utiliser Git dans son équipe et dans son contexte,
-          et quel workflow lui convient le mieux.
-        </p>
-        <div class="bg-surface-elevated rounded-lg p-4 mt-6 border-l-4 border-primary">
-          <p class="text-foreground-muted text-sm italic">
-            Tu repars avec l'ensemble du contenu : le support, les exercices exécutables
-            avec leurs corrigés, et mes skills pour qu'une IA utilise Git correctement
-            ou relise une PR / MR.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- SECTION BÉNÉFICES (white) -->
   <section class="bg-surface-elevated py-16">
     <div class="container mx-auto px-4">
@@ -580,6 +547,14 @@ const courseJsonLd = {
   <section class="bg-surface-elevated py-12">
     <div class="container mx-auto px-4">
       <Faq items={[
+        {
+          question: "Comment se passe un exercice ?",
+          answer: "Chaque exercice expose un cas réel, une situation qu'une équipe rencontre tôt ou tard. Tu tapes les commandes dans ton terminal, sur un dépôt préparé pour le cas. Un script remet l'exercice à zéro : tu peux te tromper et recommencer autant de fois que tu veux, et tout le groupe part du même état. Chaque exercice a un corrigé exécutable, qui se rejoue à côté de ton travail sans y toucher. Tu compares ton résultat au sien au lieu de recopier une solution. Le corrigé peut aussi se dérouler commande par commande : tu lis ce qui va se passer, tu valides, tu regardes le résultat. C'est utile quand une étape t'a échappé, ou pour refaire l'exercice seul plus tard."
+        },
+        {
+          question: "Avec quoi je repars après la formation ?",
+          answer: "Avec l'ensemble du contenu : le support, les exercices exécutables avec leurs corrigés, et mes skills pour qu'une IA utilise Git correctement ou relise une PR / MR."
+        },
         {
           question: "Quels sont les prérequis pour cette formation ?",
           answer: "Savoir se déplacer dans un terminal et avoir Git 2.32 ou plus. Pas besoin de connaître Git : le premier jour pose le modèle avant d'aller plus loin."
