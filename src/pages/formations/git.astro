@@ -306,7 +306,7 @@ const courseJsonLd = {
   <!-- SECTION PROGRAMME (white) -->
   <section id="programme" class="bg-surface-elevated py-16 scroll-mt-24">
     <div class="container mx-auto px-4">
-      <h2 class="text-3xl font-bold mb-8 text-center">Programme détaillé : deux jours, moitié théorie, moitié pratique</h2>
+      <h2 class="text-3xl font-bold mb-8 text-center">Programme détaillé : 2 jours pour maîtriser Git</h2>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-10 text-center">
         <div class="p-4 bg-surface rounded-lg">
@@ -319,7 +319,7 @@ const courseJsonLd = {
         </div>
         <div class="p-4 bg-surface rounded-lg">
           <div class="font-bold">Prérequis</div>
-          <div class="text-foreground-muted">Ligne de commande, Git 2.32 ou plus</div>
+          <div class="text-foreground-muted">Utilisation basique de la ligne de commande</div>
         </div>
         <div class="p-4 bg-surface rounded-lg">
           <div class="font-bold">Public</div>
@@ -331,31 +331,32 @@ const courseJsonLd = {
         <!-- Jour 1 -->
         <div class="border border-border rounded-lg overflow-hidden">
           <div class="bg-surface text-foreground-heading border-b-2 border-primary p-4">
-            <h3 class="text-xl font-bold">Jour 1 : le modèle, les fusions, la synchronisation</h3>
+            <h3 class="text-xl font-bold">Jour 1 : Comprendre et utiliser Git</h3>
           </div>
           <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border-light">
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">Le modèle et l'historique</h4>
+              <h4 class="font-bold text-primary mb-4">MATIN : Comprendre Git en profondeur</h4>
               <ul class="space-y-2 text-foreground-heading">
-                <li>• Des VCS centralisés à Git : pourquoi des instantanés plutôt que des différences</li>
-                <li>• Configuration : <code class="bg-surface-muted px-1 rounded">--system</code>, <code class="bg-surface-muted px-1 rounded">--global</code>, <code class="bg-surface-muted px-1 rounded">--local</code></li>
-                <li>• Historique et index : le marbre et la pâte à modeler</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git add -p</code>, <code class="bg-surface-muted px-1 rounded">git add -N</code>, <code class="bg-surface-muted px-1 rounded">git commit --amend</code></li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git restore</code>, <code class="bg-surface-muted px-1 rounded">git reset</code> : premiers retours en arrière</li>
-                <li>• Lire l'historique : <code class="bg-surface-muted px-1 rounded">git log --graph</code>, <code class="bg-surface-muted px-1 rounded">--follow</code>, plages <code class="bg-surface-muted px-1 rounded">A..B</code>, reflog</li>
-                <li>• <strong>Exercice :</strong> construire un historique, un commit par sujet (30 min)</li>
+                <li>• Pourquoi Git ? De RCS à SVN jusqu'aux VCS distribués</li>
+                <li>• Les zones de Git : Working Directory, Index, Repository</li>
+                <li>• Le vocabulaire : commit, branch, merge, HEAD, stash</li>
+                <li>• Configuration : machine, utilisateur, projet</li>
+                <li>• .gitignore : ignorer intelligemment</li>
+                <li>• git status : ton GPS dans Git</li>
+                <li>• <strong>TP :</strong> Construire un historique, un commit par sujet</li>
               </ul>
             </div>
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">Branches, fusions, dépôts distants</h4>
+              <h4 class="font-bold text-primary mb-4">APRÈS-MIDI : Branches et fusions</h4>
               <ul class="space-y-2 text-foreground-heading">
-                <li>• <code class="bg-surface-muted px-1 rounded">git switch</code>, et pourquoi créer une branche au moindre doute</li>
-                <li>• Fast-forward, commit de fusion, <code class="bg-surface-muted px-1 rounded">--no-ff</code>, <code class="bg-surface-muted px-1 rounded">--squash</code></li>
-                <li>• Rebase, et la règle sur les branches déjà partagées</li>
-                <li>• <strong>Exercice :</strong> fusionner la même branche de quatre façons (30 min)</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git fetch</code>, <code class="bg-surface-muted px-1 rounded">git pull --rebase</code>, <code class="bg-surface-muted px-1 rounded">pull.rebase</code>, suivi de branche</li>
-                <li>• <strong>Exercice :</strong> mettre à jour sa branche, sans puis avec conflits (45 min)</li>
-                <li>• <strong>Exercice :</strong> quatre natures de conflit, en fusion puis en rebase (25 à 45 min)</li>
+                <li>• Créer, naviguer, supprimer des branches</li>
+                <li>• git switch et git restore : les nouvelles commandes</li>
+                <li>• Fast-forward vs True merge : comprendre la différence</li>
+                <li>• Rebase : quand et comment l'utiliser</li>
+                <li>• La règle d'or : ne jamais rebaser ce qui est partagé</li>
+                <li>• Dépôts distants : fetch, pull, push</li>
+                <li>• <strong>TP :</strong> Fusionner une branche et la mettre à jour</li>
+                <li>• <strong>TP :</strong> Résoudre des conflits sans stress</li>
               </ul>
             </div>
           </div>
@@ -364,65 +365,59 @@ const courseJsonLd = {
         <!-- Jour 2 -->
         <div class="border border-border rounded-lg overflow-hidden">
           <div class="bg-surface text-foreground-heading border-b-2 border-primary p-4">
-            <h3 class="text-xl font-bold">Jour 2 : pratiques d'équipe, réécriture, urgences</h3>
+            <h3 class="text-xl font-bold">Jour 2 : Pratiques avancées et workflows</h3>
           </div>
           <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border-light">
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">Pratiques d'équipe et réécriture</h4>
+              <h4 class="font-bold text-primary mb-4">MATIN : Workflows et nettoyage d'historique</h4>
               <ul class="space-y-2 text-foreground-heading">
-                <li>• Conventional Commits, trailers, nommage des branches, tags</li>
-                <li>• Git Flow, GitHub Flow, Trunk Based Development, Ship / Show / Ask : livrer vite tout en déployant un code stable et fonctionnel</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git reset</code> : <code class="bg-surface-muted px-1 rounded">--soft</code>, <code class="bg-surface-muted px-1 rounded">--mixed</code>, <code class="bg-surface-muted px-1 rounded">--hard</code>, et le reflog comme filet</li>
-                <li>• <strong>Exercice :</strong> relire cinq commits locaux avant de pousser (40 min)</li>
-                <li>• Rebase interactif, <code class="bg-surface-muted px-1 rounded">--fixup</code>, <code class="bg-surface-muted px-1 rounded">--autosquash</code>, <code class="bg-surface-muted px-1 rounded">ORIG_HEAD</code></li>
-                <li>• <strong>Exercice :</strong> réécrire 17 commits en sept, sans changer une ligne des fichiers (45 min)</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">--force-with-lease</code>, et le cas où il ne protège pas</li>
+                <li>• Conventions de commits (Conventional Commits)</li>
+                <li>• Git Flow, GitHub Flow, Trunk Based Development : livrer vite un code stable</li>
+                <li>• Ship / Show / Ask : adapter sa stratégie de PR</li>
+                <li>• git reset : soft, mixed, hard (et quand les utiliser)</li>
+                <li>• Reflog : retrouver ce qu'on croyait perdu</li>
+                <li>• git commit --amend et rebase interactif</li>
+                <li>• Force push avec précaution : --force-with-lease</li>
+                <li>• <strong>TP :</strong> Nettoyer un historique chaotique</li>
               </ul>
             </div>
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">Annuler, propager, chercher</h4>
+              <h4 class="font-bold text-primary mb-4">APRÈS-MIDI : Annuler, déboguer, gérer l'urgence</h4>
               <ul class="space-y-2 text-foreground-heading">
-                <li>• <code class="bg-surface-muted px-1 rounded">git revert</code>, y compris d'une fusion avec <code class="bg-surface-muted px-1 rounded">-m 1</code></li>
-                <li>• <strong>Exercice :</strong> annuler un commit publié (10 min, puis 30 en bonus)</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git cherry-pick -x</code> et les plages <code class="bg-surface-muted px-1 rounded">A^..B</code></li>
-                <li>• <strong>Exercice :</strong> propager un correctif de production (10 min, puis 25 en bonus)</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git blame</code>, <code class="bg-surface-muted px-1 rounded">git bisect</code> et <code class="bg-surface-muted px-1 rounded">git bisect run</code></li>
-                <li>• <strong>Exercice :</strong> trouver le commit fautif entre deux versions (15 min, puis 10 en bonus)</li>
-                <li>• <code class="bg-surface-muted px-1 rounded">git stash</code> : le hotfix au milieu d'une feature</li>
-                <li>• <strong>Exercice :</strong> mettre son travail de côté le temps d'un correctif (15 min, puis 15 en bonus)</li>
+                <li>• Revert : annuler un commit déjà publié</li>
+                <li>• Cherry-pick : propager un correctif</li>
+                <li>• Blame et bisect : trouver le commit fautif</li>
+                <li>• Stash : gérer les interruptions</li>
+                <li>• <strong>TP :</strong> Annuler un commit publié et propager un correctif</li>
+                <li>• <strong>TP :</strong> Trouver le commit fautif</li>
               </ul>
             </div>
           </div>
         </div>
 
-        <!-- À la carte -->
+        <!-- Bonus -->
         <div class="border border-border rounded-lg overflow-hidden">
           <div class="bg-surface text-foreground-heading border-b-2 border-primary p-4">
-            <h3 class="text-xl font-bold">À piocher selon les besoins de l'équipe</h3>
+            <h3 class="text-xl font-bold">Bonus : à piocher selon les besoins de l'équipe</h3>
           </div>
           <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border-light">
             <div class="p-6">
               <ul class="space-y-2 text-foreground-heading">
-                <li>• Worktree, y compris pour faire travailler plusieurs agents IA en parallèle</li>
-                <li>• Hooks et <code class="bg-surface-muted px-1 rounded">core.hooksPath</code></li>
-                <li>• <code class="bg-surface-muted px-1 rounded">.gitattributes</code>, <code class="bg-surface-muted px-1 rounded">.mailmap</code>, <code class="bg-surface-muted px-1 rounded">.git-blame-ignore-revs</code></li>
-                <li>• Git LFS, submodules et subtrees</li>
+                <li>• Worktree : plusieurs branches en parallèle, y compris avec des agents IA</li>
+                <li>• Hooks : automatiser les vérifications</li>
+                <li>• Git internals : objects, refs, packfiles</li>
+                <li>• Configuration serveur et clés SSH</li>
               </ul>
             </div>
             <div class="p-6">
               <ul class="space-y-2 text-foreground-heading">
-                <li>• L'intérieur de <code class="bg-surface-muted px-1 rounded">.git</code> : objets, packfiles</li>
-                <li>• Un dépôt nu servi en SSH</li>
+                <li>• Git LFS, submodules et subtrees</li>
+                <li>• Les fichiers de configuration du dépôt (.gitattributes, .mailmap)</li>
                 <li>• Patchs : échanger du code sans partager l'historique</li>
                 <li>• Filtrer, anonymiser ou offusquer un dépôt avant de le publier</li>
-                <li>• <strong>Exercice :</strong> publier du code sans son historique interne (20 min)</li>
-                <li>• <strong>Exercice :</strong> purger un secret d'un dépôt déjà cloné (45 min)</li>
               </ul>
             </div>
           </div>
-          <p class="px-6 pb-6 text-foreground-muted">
-            On ne verra pas tout en deux jours. On choisit ensemble avant la session.
-          </p>
         </div>
       </div>
     </div>
