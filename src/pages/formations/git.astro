@@ -11,10 +11,10 @@ const courseJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Course',
   name: 'Formation Git avancé',
-  description: "Deux jours pour arrêter de subir Git : rebase interactif, worktree, conflits et choix d'un workflow d'équipe.",
+  description: "Deux jours, moitié théorie moitié pratique, pour faire de Git un allié : rebase interactif, revert, cherry-pick, reflog et résolution de conflits sur des cas réels.",
   url: 'https://fabiensalles.com/formations/git/',
   inLanguage: 'fr-FR',
-  teaches: ['Git', 'Rebase interactif', 'Worktree', 'Workflows Git', 'Résolution de conflits'],
+  teaches: ['Git', 'Rebase interactif', 'Résolution de conflits', 'Revert et cherry-pick', 'Reflog', 'Workflows Git'],
   hasCourseInstance: {
     '@type': 'CourseInstance',
     courseMode: 'blended',
@@ -30,7 +30,7 @@ const courseJsonLd = {
 
 <Layout
   title="Formation Git avancé : rebase, conflits, historique propre"
-  description="Rebase interactif, worktree, reflog et résolution de conflits. Deux jours pour reprendre la main sur ton historique, moitié théorie moitié pratique."
+  description="Rebase interactif, revert, cherry-pick, reflog, conflits : deux jours, moitié théorie moitié pratique, sur des cas réels. Pour débutants comme pour confirmés."
 >
   <script type="application/ld+json" set:html={JSON.stringify(courseJsonLd)} />
   <div class="container mx-auto px-4 pt-12">
@@ -42,21 +42,22 @@ const courseJsonLd = {
     <div class="container mx-auto px-4">
       <div class="text-center">
         <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-          Arrête de subir Git.<br>
-          <span class="text-primary">Maîtrise-le vraiment.</span>
+          Fais de Git un allié<br>
+          <span class="text-primary">plutôt qu'une contrainte.</span>
         </h1>
         <p class="text-xl text-foreground-heading font-medium max-w-3xl mx-auto mb-4 leading-relaxed">
-          Tu utilises Git tous les jours. Mais est-ce que tu le comprends vraiment ?<br>
-          En 2 jours, passe de "ça marche je sais pas pourquoi" à "je sais exactement ce que je fais".
+          Un travail qu'on croit perdu, un correctif à sortir en urgence,
+          une fusion à annuler alors que toute l'équipe l'a déjà récupérée.
+          Git a une réponse à chacun de ces cas, encore faut-il l'avoir pratiquée une fois.
         </p>
         <p class="text-lg text-foreground-muted max-w-2xl mx-auto mb-6">
-          Beaucoup passent à côté de la puissance de Git. Ils restent sur une utilisation
-          simpliste (add, commit, push) et continuent de faire les mêmes erreurs
-          sans jamais comprendre pourquoi.
+          Deux jours, moitié théorie et moitié pratique, sur des exercices tirés
+          de situations réelles. Tu en ressors en sachant comment te comporter
+          avec Git, et dans quel cas.
         </p>
         <div class="flex justify-center mb-8">
           <span class="px-4 py-2 bg-surface-muted text-foreground rounded-full text-sm font-medium">
-            Comprendre les mécanismes, pas mémoriser les commandes
+            Pour les débutants comme pour ceux qui l'utilisent depuis des années
           </span>
         </div>
         <a
@@ -244,49 +245,49 @@ const courseJsonLd = {
 
       <div class="grid md:grid-cols-2 gap-8">
         <div class="bg-surface-elevated p-8 rounded-xl border border-border-light">
-          <h3 class="text-xl font-bold mb-6">Tu utilises déjà Git :</h3>
+          <h3 class="text-xl font-bold mb-6">Tu débutes avec Git :</h3>
           <ul class="space-y-4 text-foreground">
             <li class="flex items-start gap-3">
-              <Icon name="mdi:wrench" class="w-6 h-6 text-primary" />
-              <span>Tu fais tes commits mais tu ne comprends pas toujours ce qui se passe</span>
+              <Icon name="mdi:autorenew" class="w-6 h-6 text-primary" />
+              <span>Tu viens de SVN ou d'un autre outil, et Git te paraît compliqué</span>
             </li>
             <li class="flex items-start gap-3">
-              <Icon name="mdi:broom" class="w-6 h-6 text-primary" />
-              <span>Tu voudrais nettoyer ton historique mais tu as peur de tout casser</span>
+              <Icon name="mdi:book-open-variant" class="w-6 h-6 text-primary" />
+              <span>Tu l'as appris sur le tas et tu sens qu'il te manque les bases</span>
             </li>
             <li class="flex items-start gap-3">
-              <Icon name="mdi:sword-cross" class="w-6 h-6 text-primary" />
-              <span>Tu subis les conflits au lieu de les anticiper</span>
+              <Icon name="mdi:sprout" class="w-6 h-6 text-primary" />
+              <span>Tu préfères comprendre avant de prendre de mauvaises habitudes</span>
             </li>
             <li class="flex items-start gap-3">
-              <Icon name="mdi:account-group" class="w-6 h-6 text-primary" />
-              <span>Tu es tech lead et tu veux harmoniser les pratiques de ton équipe</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <Icon name="mdi:brain" class="w-6 h-6 text-primary" />
-              <span>Tu en as marre d'apprendre des commandes sans comprendre le "pourquoi"</span>
+              <Icon name="mdi:rocket-launch" class="w-6 h-6 text-primary" />
+              <span>Tu rejoins une équipe qui l'utilise et tu veux être à l'aise vite</span>
             </li>
           </ul>
         </div>
 
         <div class="bg-surface-elevated p-8 rounded-xl border border-border-light">
-          <h3 class="text-xl font-bold mb-6">Tu découvres Git :</h3>
+          <h3 class="text-xl font-bold mb-6">Tu l'utilises déjà tous les jours :</h3>
           <ul class="space-y-4 text-foreground">
             <li class="flex items-start gap-3">
-              <Icon name="mdi:autorenew" class="w-6 h-6 text-primary" />
-              <span>Tu viens de SVN ou d'un autre système et Git te semble compliqué</span>
+              <Icon name="mdi:broom" class="w-6 h-6 text-primary" />
+              <span>Tu repousses la réécriture d'historique par peur d'abîmer ta branche</span>
             </li>
             <li class="flex items-start gap-3">
-              <Icon name="mdi:book-open-variant" class="w-6 h-6 text-primary" />
-              <span>Tu as appris Git "sur le tas" et tu sens qu'il te manque des bases</span>
+              <Icon name="mdi:sword-cross" class="w-6 h-6 text-primary" />
+              <span>Tu résous les conflits en espérant ne rien avoir écrasé</span>
             </li>
             <li class="flex items-start gap-3">
-              <Icon name="mdi:sprout" class="w-6 h-6 text-primary" />
-              <span>Tu veux comprendre Git avant de prendre de mauvaises habitudes</span>
+              <Icon name="mdi:account-group" class="w-6 h-6 text-primary" />
+              <span>Tu es tech lead et tu veux des règles d'équipe que chacun sait expliquer</span>
             </li>
             <li class="flex items-start gap-3">
-              <Icon name="mdi:rocket-launch" class="w-6 h-6 text-primary" />
-              <span>Tu rejoins une équipe qui utilise Git et tu veux être opérationnel vite</span>
+              <Icon name="mdi:earth" class="w-6 h-6 text-primary" />
+              <span>Ton équipe publie une partie de son code en open source depuis une forge interne</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Icon name="mdi:brain" class="w-6 h-6 text-primary" />
+              <span>Tu estimes avoir un bon niveau : les bonus et les cas d'équipe vont plus loin que l'usage courant</span>
             </li>
           </ul>
         </div>
@@ -294,9 +295,9 @@ const courseJsonLd = {
 
       <div class="mt-10 p-6 bg-surface-elevated rounded-xl border border-border-light text-center">
         <p class="text-lg font-semibold text-foreground-heading">
-          Cette formation n'est PAS réservée aux experts.<br>
-          Elle est conçue pour te donner une vraie maîtrise de Git,<br>
-          que tu partes de zéro ou que tu veuilles combler tes lacunes.
+          Un groupe de niveaux mélangés avance ensemble.<br>
+          Beaucoup d'exercices ont un tronc commun et un bonus :<br>
+          les débutants consolident le premier, les plus à l'aise enchaînent sur le second.
         </p>
       </div>
     </div>
@@ -334,24 +335,27 @@ const courseJsonLd = {
           </div>
           <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border-light">
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">MATIN — Comprendre Git en profondeur</h4>
+              <h4 class="font-bold text-primary mb-4">MATIN : Comprendre Git en profondeur</h4>
               <ul class="space-y-2 text-foreground-heading">
                 <li>• Pourquoi Git ? De RCS à SVN jusqu'aux VCS distribués</li>
-                <li>• Les 3 zones : Working Directory, Index, Repository</li>
+                <li>• Les zones de Git : Working Directory, Index, Repository</li>
                 <li>• Le vocabulaire : commit, branch, merge, HEAD, stash</li>
                 <li>• Configuration : machine, utilisateur, projet</li>
                 <li>• .gitignore : ignorer intelligemment</li>
                 <li>• git status : ton GPS dans Git</li>
+                <li>• <strong>TP :</strong> Construire un historique, un commit par sujet</li>
               </ul>
             </div>
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">APRÈS-MIDI — Branches et fusions</h4>
+              <h4 class="font-bold text-primary mb-4">APRÈS-MIDI : Branches et fusions</h4>
               <ul class="space-y-2 text-foreground-heading">
                 <li>• Créer, naviguer, supprimer des branches</li>
                 <li>• git switch et git restore : les nouvelles commandes</li>
                 <li>• Fast-forward vs True merge : comprendre la différence</li>
                 <li>• Rebase : quand et comment l'utiliser</li>
                 <li>• La règle d'or : ne jamais rebaser ce qui est partagé</li>
+                <li>• Dépôts distants : fetch, pull, push</li>
+                <li>• <strong>TP :</strong> Fusionner une branche et la mettre à jour</li>
                 <li>• <strong>TP :</strong> Résoudre des conflits sans stress</li>
               </ul>
             </div>
@@ -365,7 +369,7 @@ const courseJsonLd = {
           </div>
           <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border-light">
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">MATIN — Nettoyer et gérer l'urgence</h4>
+              <h4 class="font-bold text-primary mb-4">MATIN : Nettoyer et gérer l'urgence</h4>
               <ul class="space-y-2 text-foreground-heading">
                 <li>• git reset : soft, mixed, hard (et quand les utiliser)</li>
                 <li>• git commit --amend et rebase interactif</li>
@@ -376,14 +380,34 @@ const courseJsonLd = {
               </ul>
             </div>
             <div class="p-6">
-              <h4 class="font-bold text-primary mb-4">APRÈS-MIDI — Workflows et collaboration</h4>
+              <h4 class="font-bold text-primary mb-4">APRÈS-MIDI : Workflows et collaboration</h4>
               <ul class="space-y-2 text-foreground-heading">
                 <li>• Conventions de commits (Conventional Commits)</li>
                 <li>• Git Flow, GitHub Flow, Trunk Based Development</li>
                 <li>• Ship / Show / Ask : adapter sa stratégie de PR</li>
                 <li>• Configuration serveur et clés SSH</li>
                 <li>• Git internals : objects, refs, packfiles, hooks</li>
-                <li>• <strong>TP :</strong> Mettre en place un workflow d'équipe</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Bonus -->
+        <div class="border border-border rounded-lg overflow-hidden">
+          <div class="bg-surface text-foreground-heading border-b-2 border-primary p-4">
+            <h3 class="text-xl font-bold">Bonus : à piocher selon les besoins de l'équipe</h3>
+          </div>
+          <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border-light">
+            <div class="p-6">
+              <ul class="space-y-2 text-foreground-heading">
+                <li>• Worktree pour faire travailler des agents IA en parallèle</li>
+                <li>• Git LFS, submodules et subtrees</li>
+              </ul>
+            </div>
+            <div class="p-6">
+              <ul class="space-y-2 text-foreground-heading">
+                <li>• Les fichiers de configuration du dépôt (.gitattributes, .mailmap)</li>
+                <li>• Patchs : échanger du code sans partager l'historique</li>
+                <li>• Filtrer, anonymiser ou offusquer un dépôt avant de le publier</li>
               </ul>
             </div>
           </div>
@@ -448,6 +472,7 @@ const courseJsonLd = {
           une source de conflits (et pas que dans le code).
         </p>
         <p>
+          Comment livrer vite tout en déployant un code stable et fonctionnel ?
           Cette formation te donne les clés pour que ton équipe travaille
           ensemble efficacement :
         </p>
@@ -456,6 +481,7 @@ const courseJsonLd = {
           <li>• Des <strong>conventions de commits</strong> partagées</li>
           <li>• Un <strong>workflow adapté</strong> à votre façon de travailler</li>
           <li>• Des <strong>règles claires</strong> sur quand merger, rebaser, squasher</li>
+          <li>• Des <strong>revues de code</strong> qui discutent le code, pas la personne</li>
         </ul>
       </div>
     </div>
@@ -482,8 +508,7 @@ const courseJsonLd = {
           mais parce qu'expliquer m'aide également à approfondir les sujets que j'enseigne.
         </p>
         <p>
-          Mon objectif : que tu comprennes Git, pas juste que tu l'utilises.
-          Parce que quand tu comprends, tout devient plus simple.
+          J'ai entièrement refondu le support et les exercices fin 2026.
         </p>
       </div>
     </div>
@@ -499,23 +524,23 @@ const courseJsonLd = {
           <h3 class="font-bold text-lg mb-3">Intra-entreprise</h3>
           <p class="text-foreground-muted">
             Je me déplace dans tes locaux pour former ton équipe.
-            Idéal pour créer une culture Git commune.
+            Tout le monde repart avec les mêmes règles.
           </p>
         </div>
         <div class="p-6 bg-surface-elevated border border-border-light rounded-lg text-center">
           <div class="mb-4 flex justify-center"><Icon name="mdi:laptop" class="w-10 h-10 text-primary" /></div>
           <h3 class="font-bold text-lg mb-3">À distance</h3>
           <p class="text-foreground-muted">
-            Formation en visioconférence avec les mêmes exercices pratiques.
-            Parfait pour les équipes distribuées.
+            En visioconférence, avec les mêmes exercices :
+            ils tournent sur la machine de chacun.
           </p>
         </div>
         <div class="p-6 bg-surface-elevated border border-border-light rounded-lg text-center">
           <div class="mb-4 flex justify-center"><Icon name="mdi:crosshairs-gps" class="w-10 h-10 text-primary" /></div>
           <h3 class="font-bold text-lg mb-3">Sur mesure</h3>
           <p class="text-foreground-muted">
-            Je peux adapter le contenu à ton contexte spécifique,
-            ton stack technique ou tes problématiques.
+            J'adapte le contenu à ton contexte : ta forge, vos conventions,
+            le cas qui vous a déjà coûté une journée.
           </p>
         </div>
       </div>
@@ -530,20 +555,32 @@ const courseJsonLd = {
     <div class="container mx-auto px-4">
       <Faq items={[
         {
+          question: "Comment se passe un exercice ?",
+          answer: "Chaque exercice expose un cas réel, une situation qu'une équipe rencontre tôt ou tard. Tu tapes les commandes dans ton terminal, sur un dépôt préparé pour le cas. Un script remet l'exercice à zéro : tu peux te tromper et recommencer autant de fois que tu veux, et tout le groupe part du même état."
+        },
+        {
+          question: "Avec quoi je repars après la formation ?",
+          answer: "Avec l'ensemble du contenu : le support, les exercices exécutables avec leurs corrigés, et mes skills pour qu'une IA utilise Git correctement ou relise une PR / MR."
+        },
+        {
           question: "Quels sont les prérequis pour cette formation ?",
-          answer: "Une utilisation basique de la ligne de commande suffit. Pas besoin d'être expert Git, on reprend les fondamentaux avant d'aller dans l'avancé."
+          answer: "Savoir se déplacer dans un terminal et avoir Git 2.32 ou plus. Pas besoin de connaître Git : le premier jour pose le modèle avant d'aller plus loin."
         },
         {
           question: "Est-ce utile si mon équipe utilise déjà Git au quotidien ?",
-          answer: "C'est justement le cas le plus fréquent. La plupart des équipes utilisent Git sans vraiment le comprendre. Cette formation transforme le \"ça marche je sais pas pourquoi\" en \"je sais exactement ce que je fais\"."
+          answer: "Oui. Les exercices partent de cas qui arrivent à des équipes en place : un correctif à propager, une fusion à annuler, une branche à réécrire avant la revue. Beaucoup ont un bonus pour ceux qui vont plus vite."
         },
         {
           question: "GitFlow, Trunk-Based, GitHub Flow... c'est couvert ?",
-          answer: "Oui. On couvre les principaux workflows (GitFlow, GitHub Flow, Trunk-Based Development) avec leurs trade-offs. L'objectif est que tu comprennes lequel est adapté à ton équipe et pourquoi."
+          answer: "Oui, c'est l'après-midi du deuxième jour : Git Flow, GitHub Flow, Trunk Based Development et Ship / Show / Ask. Je présente ce que chacun impose à l'équipe, pour que vous puissiez choisir celui qui convient à votre contexte."
+        },
+        {
+          question: "Est-ce que les exercices fonctionnent sous Windows ?",
+          answer: "Oui, avec Git Bash, installé avec Git for Windows. Les corrigés sont rejoués automatiquement sous Windows et sous Ubuntu."
         },
         {
           question: "La formation peut-elle être adaptée à notre contexte ?",
-          answer: "Absolument. Je peux adapter les exercices à vos workflows existants, vos conventions et vos problématiques spécifiques. C'est l'avantage du format intra-entreprise."
+          answer: "Oui. Le deuxième jour contient des modules à piocher (worktree, LFS, submodules, patchs, anonymisation d'un dépôt, publication open source), et je peux écrire un exercice à partir d'un cas que ton équipe a vécu. C'est l'avantage du format intra-entreprise."
         }
       ]} />
     </div>
